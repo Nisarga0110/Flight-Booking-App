@@ -5,7 +5,7 @@
 <test name="FlightBookingTest">
 
 <classes>
-<class name="FlightBookingTest"/>
+<class name="tests.FlightBookingTest"/>
 </classes>
 
 </test>
