@@ -1,13 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-
-<suite name="Suite">
-
-<test name="FlightBookingTest">
-
-<classes>
-<class name="tests.FlightBooking"/>
-</classes>
-
-</test>
-
-</suite>
+<suite name="FlightSuite">
+  <test  name="FlightsTest">
+    <classes>
+      <class name="tests.FlightsBooking"/>
+    </classes>
+  </test> 
+  
+</suite> 
